@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Kursplaner Sekundarstufe II</title>
-<meta name="claude:search" content="Interaktive Ausfüllhilfe für die Kurswahl der Sekundarstufe II am Musikalisch-Sportlichen Gymnasium Leipzig. Man wählt Schritt für Schritt Leistungskurse, Grundkurse, Sport und Prüfungsfächer und erhält eine Vorlage für den Papier-Belegplan. Dunkle, farbige Glasoptik für Handy und PC.">
+<meta name="claude:search" content="Interaktive Ausfüllhilfe für die Kurswahl der Sekundarstufe II am Musikalisch-Sportlichen Gymnasium Leipzig. Man wählt Schritt für Schritt Leistungskurse, Grundkurse, Sport und Prüfungsfächer und erhält den Belegplan zum Ausdrucken oder als Vorlage für den Papier-Belegplan. Dunkle, farbige Glasoptik für Handy und PC.">
 <meta name="color-scheme" content="light dark">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="no-referrer">
@@ -263,8 +263,8 @@ const QUIZ = [
    q:"Ab wie vielen Punkten ist ein Kurs nicht mehr unterpunktet?",o:["ab 3","ab 5","ab 7"],a:1,f:"Richtig: ab 5 Punkten. Unter 5 Punkten zählt ein Kurs als Unterkurs.",s:"abend"},
   {h:"40 Kurse zählen fürs Abitur",t:"Ein Kurs ist ein Fach in einem Halbjahr. Wer Mathe in allen vier Halbjahren hat, hat also vier Mathe-Kurse. In allen vier Halbjahren zusammen belegt man rund 50 Kurse. 40 davon bringt man ins Abitur ein, Leistungskurse zählen dabei doppelt. Höchstens acht der eingebrachten Kurse dürfen unter 5 Punkten liegen, davon höchstens vier aus Leistungskursen. Kein Kurs darf 0 Punkte haben, auch keiner, den man gar nicht einbringen will.",info:"einbringen",
    q:"Was passiert, wenn du in einem Kurs 0 Punkte bekommst?",o:["Nichts, ich bringe den Kurs einfach nicht ein","Er zählt als ganz normaler Unterkurs","Der Kurs gilt als nicht belegt. Ohne Wiederholung gibt es keine Zulassung zum Abitur"],a:2,f:"Richtig. Ein Kurs mit 0 Punkten gilt als nicht belegt. Wer zum Abitur zugelassen werden will, muss wiederholen. Eine Ausnahme gibt es nicht. Auf Antrag kann man den Zeitraum von 11/2 bis 12/1 wiederholen, sonst wird die Jahrgangsstufe wiederholt.",s:"abend",info2:"nullpunkte"},
-  {h:"Der Belegplan ist endgültig",t:"Was auf dem Belegplan steht, wird alle vier Halbjahre belegt. Abgabe ist am Freitag, 15. Januar 2027. Danach lässt sich nichts mehr ändern. Einzige Ausnahme: Ein Kurs kommt nicht zustande, dann gilt der Zweitwunsch. Unterschreiben musst du ihn zusammen mit deinen Eltern.",info:"zweitwunsch",
-   q:"Kann man nach der Abgabe noch einen Kurs wechseln?",o:["Ja, bis zu den Sommerferien","Nein, nur der Zweitwunsch greift, wenn ein Kurs nicht zustande kommt","Ja, jederzeit mit Antrag"],a:1,f:"Richtig. Deshalb lohnt es sich, die Wahl in Ruhe zu durchdenken.",s:"abend"},
+  {h:"Der Belegplan ist endgültig",t:"Was auf dem Belegplan steht, wird alle vier Halbjahre belegt. Abgabe ist am Freitag, 15. Januar 2027. Danach lässt sich nichts mehr ändern. Einzige Ausnahme: Ein Kurs kommt nicht zustande oder ist zu voll, dann gilt der Zweitwunsch. Unterschreiben musst du ihn zusammen mit deinen Eltern.",info:"zweitwunsch",
+   q:"Kann man nach der Abgabe noch einen Kurs wechseln?",o:["Ja, bis zu den Sommerferien","Nein, nur der Zweitwunsch kann noch greifen","Ja, jederzeit mit Antrag"],a:1,f:"Richtig. Deshalb lohnt es sich, die Wahl in Ruhe zu durchdenken.",s:"abend"},
   {h:"Das Abitur: fünf Prüfungsfächer",t:"Es gibt drei schriftliche und zwei mündliche Prüfungen. Beide LK werden schriftlich geprüft. Deutsch und Mathe sind immer Prüfungsfächer. Dazu kommen mindestens ein gesellschaftswissenschaftliches Fach und mindestens eine Naturwissenschaft oder Fremdsprache. Die Prüfungsfächer legt man erst zu Beginn von Klasse 12 fest.",info:"pruefung",
    q:"Welche Fächer sind immer Prüfungsfächer?",o:["Deutsch und Mathematik","Englisch und Mathematik","Nur die beiden Leistungskurse"],a:0,f:"Richtig. Eines davon ist dein LK, das andere prüfst du als Grundkurs, schriftlich oder mündlich.",s:"heft"},
   {h:"Wie wählt man gut?",t:"Gute Gründe für einen Leistungskurs sind: Das Fach begeistert dich, du bist darin bisher gut, und es passt zu dem, was du später studieren oder lernen willst. Herr Fischer hat am Infoabend die Begeisterung an erste Stelle gesetzt und den Studienwunsch an dritte. Für manche Studiengänge kann ein passender LK aber durchaus helfen. Schlechte Gründe sind: was dein Freundeskreis wählt, wer deine Lieblingslehrkraft ist oder was deine Eltern wollen. Ein LK in einem Fach, in dem du bisher kämpfen musstest, ist ungünstig.",info:"studium",
@@ -279,13 +279,13 @@ const INFO = {
   <li><b>Infoabend Sekundarstufe II</b> am 3. November 2026, Vortrag der Oberstufenkoordination (Herr Fischer). Mitschrift und Notizen von Eltern.</li>
   <li><b>Das Abitur am allgemeinbildenden Gymnasium</b>, Broschüre des Sächsischen Staatsministeriums für Kultus, Ausgabe 2026. <a href="https://publikationen.sachsen.de/bdb/artikel/50454" target="_blank" rel="noopener noreferrer">publikationen.sachsen.de</a></li>
   <li><b>Informationsmaterial der Schule</b> (Stand ca. 2024), Rahn Education. <a href="https://rahn.education/fileadmin/user_upload/Leipzig__Standort_Campus_Graphisches_Viertel/Musikalisch-Sportliches_Gymnasium/Dokumente/LPZ_GYM_Informationsmaterial_2024.pdf" target="_blank" rel="noopener noreferrer">rahn.education (PDF)</a></li>
-  <li><b>Auskunft der Oberstufenkoordination</b> (Herr Fischer): Physik-LK, Ersetzen von Fächern, Stunden der Fremdsprachen, Sport in 11/1 und 11/2.</li>
+  <li><b>Auskunft der Oberstufenkoordination</b> (Herr Fischer): Physik-LK, Ersetzen von Fächern, Stunden der Fremdsprachen, Sport in 11/1 und 11/2, Prüfungsfächer bei Musik als 3. LK, Besondere Lernleistung, Annahme des ausgedruckten Belegplans.</li>
   <li><b>Schulordnung Gymnasien Abiturprüfung (SOGYA)</b>, Fassung ab 1. August 2026, insbesondere § 32 Abs. 7 (Abschluss beim Abgang nach Klasse 10), § 34 (Wiederholung), § 39 Abs. 5 (Stunden der Fremdsprachen), §§ 42 und 43 (Grundkurse, Ersetzen), §§ 44 und 45 (Musik als 3. LK), § 48 (Einbringen), § 49 (Besondere Lernleistung), § 50 (Prüfungsfächer) und § 51 (Prüfung bei Musik als 3. LK). <a href="https://revosax.sachsen.de/vorschrift/20003" target="_blank" rel="noopener noreferrer">revosax.sachsen.de</a></li>
   <li><b>VwV Durchführung Oberstufe und Abiturprüfung</b>, Sächsisches Staatsministerium für Kultus. <a href="https://revosax.sachsen.de/vorschrift/21062" target="_blank" rel="noopener noreferrer">revosax.sachsen.de</a></li>
   <li><b>Teamseite der Schule</b> für Namen und Funktionen der Ansprechpersonen. <a href="https://rahn.education/musikalisch-sportliches-gymnasium-leipzig/unser-team" target="_blank" rel="noopener noreferrer">rahn.education</a></li>
-  </ol><p class="hint">Stand der Auswertung: 10. Dezember 2026.</p>`,s:""},
-  datenschutz:{t:"Über diese Seite und Datenschutz",b:`<p><b>Erstellt von Ilko Eichelmann.</b> Diese Seite ist eine private, nichtkommerzielle Ausfüllhilfe für den Belegplan am Musikalisch-Sportlichen Gymnasium Leipzig. Sie ist mit der Oberstufenkoordination abgestimmt, herausgegeben wird sie aber nicht von der Schule.</p><p><b>Version 1.0</b> (Build 82), Stand 11. Dezember 2026. Wenn dir ein Fehler auffällt, schreib bitte an die Kontaktadresse.</p><p><b>Kontakt für Rückfragen:</b> <span class="em" data-u="post" data-h="ilkoeichelmann" data-t="de">(Adresse wird geladen)</span></p><p><b>Geprüft:</b> Die Regeln dieser Ausfüllhilfe hat die Oberstufenkoordination für die Kurswahl 2027/28 geprüft. Sie stützen sich auf die Schulordnung, die Unterlagen der Schule, die Auskunft der Oberstufenkoordination, den Infoabend und die Broschüre des Kultusministeriums (siehe Quellen). Verbindlich sind weiterhin allein der Belegplan, die Hinweise der Schule und die Schulordnung Gymnasien Abiturprüfung. Bei Fragen zur Kurswahl hilft die Oberstufenkoordination.</p><p><b>Datenschutz:</b> Die Seite selbst überträgt keine Eingaben, setzt keine Cookies, nutzt keine Statistik- oder Tracking-Dienste und lädt keine Inhalte von fremden Servern. Auch die Schrift ist in die Seite eingebaut.</p><p><b>Freiwilliges Merken:</b> Nur wenn du „Meine Angaben merken“ einschaltest, speichert dein Browser deine Angaben lokal auf deinem Gerät. Sie verlassen das Gerät nicht. Ausschalten oder „Alle Angaben löschen“ entfernt sie wieder.</p><p><b>Hosting:</b> Die Seite liegt bei GitHub Pages, einem Dienst der GitHub, Inc. (USA). Beim Aufruf verarbeitet GitHub technisch notwendige Verbindungsdaten wie die IP-Adresse und speichert sie zur Absicherung des Dienstes. Näheres steht in der <a href="/datenschutz.html">Datenschutzerklärung</a>, Anbieterangaben im <a href="/impressum.html">Impressum</a>.</p>`,s:""},
-  abgabe:{t:"Abgabe des Belegplans",b:`<ul class="tight"><li><b>Termin:</b> Freitag, 15. Januar 2027</li><li><b>Wo:</b> bei der Klassenlehrkraft</li><li><b>Unterschriften:</b> du und deine Eltern</li></ul><p>Mit der Abgabe ist der Belegplan endgültig. Die Kurse gelten für alle vier Halbjahre. Einzige Ausnahme ist der Zweitwunsch, wenn ein Kurs nicht zustande kommt. Kläre offene Fragen deshalb vor der Abgabe, zum Beispiel in der Sprechzeit der Oberstufenkoordination.</p><p>Diese Seite erstellt nur eine Vorlage. Abgegeben wird der Papier-Belegplan der Schule.</p>`,s:"abend"},
+  </ol><p class="hint">Stand der Auswertung: 11. Dezember 2026.</p>`,s:""},
+  datenschutz:{t:"Über diese Seite und Datenschutz",b:`<p><b>Erstellt von Ilko Eichelmann.</b> Diese Seite ist eine private, nichtkommerzielle Ausfüllhilfe für den Belegplan am Musikalisch-Sportlichen Gymnasium Leipzig. Sie ist mit der Oberstufenkoordination abgestimmt, herausgegeben wird sie aber nicht von der Schule.</p><p><b>Version 1.0</b> (Build 83), Stand 11. Dezember 2026. Wenn dir ein Fehler auffällt, schreib bitte an die Kontaktadresse.</p><p><b>Kontakt für Rückfragen:</b> <span class="em" data-u="post" data-h="ilkoeichelmann" data-t="de">(Adresse wird geladen)</span></p><p><b>Geprüft:</b> Die Regeln dieser Ausfüllhilfe hat die Oberstufenkoordination für die Kurswahl 2027/28 geprüft. Sie stützen sich auf die Schulordnung, die Unterlagen der Schule, die Auskunft der Oberstufenkoordination, den Infoabend und die Broschüre des Kultusministeriums (siehe Quellen). Verbindlich sind weiterhin allein der Belegplan, die Hinweise der Schule und die Schulordnung Gymnasien Abiturprüfung. Bei Fragen zur Kurswahl hilft die Oberstufenkoordination.</p><p><b>Datenschutz:</b> Die Seite selbst überträgt keine Eingaben, setzt keine Cookies, nutzt keine Statistik- oder Tracking-Dienste und lädt keine Inhalte von fremden Servern. Auch die Schrift ist in die Seite eingebaut.</p><p><b>Freiwilliges Merken:</b> Nur wenn du „Meine Angaben merken“ einschaltest, speichert dein Browser deine Angaben lokal auf deinem Gerät. Sie verlassen das Gerät nicht. Ausschalten oder „Alle Angaben löschen“ entfernt sie wieder.</p><p><b>Hosting:</b> Die Seite liegt bei GitHub Pages, einem Dienst der GitHub, Inc. (USA). Beim Aufruf verarbeitet GitHub technisch notwendige Verbindungsdaten wie die IP-Adresse und speichert sie zur Absicherung des Dienstes. Näheres steht in der <a href="/datenschutz.html">Datenschutzerklärung</a>, Anbieterangaben im <a href="/impressum.html">Impressum</a>.</p>`,s:""},
+  abgabe:{t:"Abgabe des Belegplans",b:`<ul class="tight"><li><b>Termin:</b> Freitag, 15. Januar 2027</li><li><b>Wo:</b> bei der Klassenlehrkraft</li><li><b>Unterschriften:</b> du und deine Eltern</li></ul><p>Mit der Abgabe ist der Belegplan endgültig. Die Kurse gelten für alle vier Halbjahre. Einzige Ausnahme ist der Zweitwunsch, wenn ein Kurs nicht zustande kommt oder zu voll ist. Kläre offene Fragen deshalb vor der Abgabe, zum Beispiel in der Sprechzeit der Oberstufenkoordination.</p><p>Abgeben kannst du den Papier-Belegplan der Schule oder das ausgedruckte Formular dieser Seite. Den Ausdruck nimmt die Oberstufenkoordination ebenfalls an, er muss nur noch unterschrieben werden.</p>`,s:"abend"},
   oberstufe:{t:"Oberstufenkoordination",b:`<p>Für Fragen zur Kurswahl, zum Belegplan, zum Einbringen und zum Abitur ist die Oberstufenkoordination zuständig. Derzeit ist das Herr Fischer. Er ist auch die richtige Adresse, wenn hier etwas unklar bleibt.</p><ul class="tight"><li><b>Schülersprechzeit:</b> montags in der Mittagspause, 11:35 bis 12:00 Uhr, in seinem Büro, Raum 206.</li><li><b>Termine nach Absprache:</b> Montags ist die Sprechzeit oft voll. Herr Fischer bietet deshalb auch eigene Termine an.</li><li><b>Kontakt:</b> per E-Mail (Adresse auf der Präsentation vom Infoabend) oder über Teams.</li><li>Bei Bedarf kommt er auch in die KT-Stunde (Kompetenztraining).</li><li><b>Abgabe des Belegplans:</b> Freitag, 15. Januar 2027. Fragen am besten vorher klären.</li></ul>`,s:"abend"},
   tutor:{t:"Tutorin oder Tutor",b:`<p>Weil sich die Klassen auflösen, bekommt jede Tutorengruppe eine Tutorin oder einen Tutor. Diese Person übernimmt die Rolle der bisherigen Klassenlehrkraft und ist im Alltag deine erste Anlaufstelle.</p><p>Für Fragen zur Kurswahl, zum Einbringen und zum Abitur gibt es zusätzlich die Oberstufenkoordination. Derzeit ist das Herr Fischer.</p>`,s:"abend"},
   lkgk:{t:"Leistungskurs oder Grundkurs",b:`<ul class="tight"><li><b>Leistungskurs:</b> 5 Stunden pro Woche, erhöhtes Anforderungsniveau, zwei Klausuren pro Halbjahr (in 12/2 eine).</li><li><b>Grundkurs:</b> meist 2 Stunden pro Woche, grundlegendes Niveau, eine Klausur pro Halbjahr. Deutsch und Mathe als Grundkurs haben 4 Stunden.</li><li>Ein Fach ist entweder LK oder GK, nie beides.</li><li>Ein LK kommt an dieser Schule schon ab fünf bis sechs Teilnehmenden zustande.</li></ul><p>Weil alle andere Kurse wählen, haben nicht alle dieselbe Zahl an Wochenstunden.</p>`,s:"heft"},
@@ -338,7 +338,7 @@ const costTxt = P => P.cost===P.costMax?`ca. ${P.cost} €`:`ca. ${P.cost} bis $
 /* Zeilen „Fremdsprache“ im Belegplan: oben 3 Std., darunter 2 Std. Ersetzt die 2. Fremdsprache Geografie oder GRW, steht sie nur unten im Formular. */
 function fsRows(P){ const L=P.isLK, fsIn=P.fs2 && !P.gk.some(c=>c.k==="FS2"&&c.repl); return {top: fsIn ? fs2Name() : (L("E")||P.fs2 ? "" : "Englisch"), low: (!L("E") && P.fs2) ? "Englisch" : ""}; }
 const replCode = r => ({GEO:"GEO",GRW:"G/R/W",BIO:"BIO",CH:"CH",PH:"PH"}[r]);
-const ABGABE="15.01.2027";
+const ABGABE="15. Januar 2027";
 /* ---------- Regelwerk ---------- */
 let PLAN=null, PLAN_KEY="";
 function plan(){ const key=JSON.stringify(S); if(PLAN && key===PLAN_KEY) return PLAN; PLAN_KEY=key; return PLAN=planCalc(); }
@@ -356,7 +356,7 @@ function planCalc(){
   // Leistungskurse
   if(!S.lk1) E("Wähle dein erstes Leistungskursfach (Deutsch oder Mathe).");
   if(!S.lk2) E("Wähle dein zweites Leistungskursfach.");
-  if(S.lk2 && !S.lk2alt) W("Gib einen Zweitwunsch für den 2. LK an. Er greift, wenn dein Kurs nicht zustande kommt.");
+  if(S.lk2 && !S.lk2alt) W("Gib einen Zweitwunsch für den 2. LK an. Er greift, wenn dein Kurs nicht zustande kommt oder zu voll ist.");
   if(S.lk2alt && S.lk2alt===S.lk2) E("Der Zweitwunsch muss ein anderes Fach sein als der 2. LK.");
   if(S.lk2==="KU" || S.lk2alt==="KU") I("Für den LK Kunst gibt es nach Abgabe des Belegplans eine Eignungsprüfung. Wer sie nicht besteht, bekommt den Zweitwunsch.");
   if(S.mlk){
@@ -380,7 +380,7 @@ function planCalc(){
 
   // Kunst / Musik
   if(!S.mlk){
-    if(isLK("KU")) I("Mit LK Kunst werden die Grundkurse Kunst und Musik gesperrt.");
+    if(isLK("KU")){ /* Hinweis steht in der Karte Musik oder Kunst */ }
     else if(!g.mk) E("Wähle Musik oder Kunst als Grundkurs.");
     else add(g.mk,2);
   }
@@ -543,7 +543,7 @@ function navBtns(){
 /* ---------- Schritte ---------- */
 function stepIntro(){
   let h=`<section class="card"><h2>Was dich in der Oberstufe erwartet</h2>
-  <p class="lead">Zuerst kommen sieben kurze Abschnitte mit je einer Frage. Danach stellst du deinen Kursplan zusammen und bekommst eine Vorlage für den Papier-Belegplan.</p>
+  <p class="lead">Zuerst kommen sieben kurze Abschnitte mit je einer Frage. Danach stellst du deinen Kursplan zusammen und bekommst deinen Belegplan zum Ausdrucken oder als Vorlage für den Papier-Belegplan.</p>
   <div class="msg info">Abgabe des Belegplans: <b>Freitag, 15. Januar 2027</b>, bei der Klassenlehrkraft. Unterschreiben musst du ihn zusammen mit deinen Eltern.</div>${rememberBox()}</section>`;
   QUIZ.forEach((c,i)=>{
     if(QFOLD.has(i) && quizOk(i)){ h+=`<section class="card quiz qfold" id="q${i}"><button type="button" class="qopen" data-qopen="${i}" aria-label="${esc(c.h)} aufklappen"><span class="num">✓</span><span class="qt">${esc(c.h)}</span><i class="chev" aria-hidden="true"></i></button></section>`; return; }
@@ -661,7 +661,7 @@ function stepLK(){
   <p class="lead">Zur Wahl stehen Biologie, Englisch, Geschichte, Kunst und Physik.</p>${ib("kunst","LK Kunst und Eignungsprüfung")}${ib("studium","LK und Studienwunsch")}
   ${opts("lk2",lk2opts.map(k=>[k,N[k],k==="KU"?"mit Eignungsprüfung":tag(k)]))}
   <h3>Zweitwunsch</h3>
-  <p class="hint">Er greift, wenn dein 2. LK nicht zustande kommt (weniger als fünf bis sechs Teilnehmende) oder du die Eignungsprüfung für Kunst nicht bestehst.</p>${ib("zweitwunsch","Mehr zum Zweitwunsch")}
+  <p class="hint">Er greift, wenn dein 2. LK nicht zustande kommt (weniger als fünf bis sechs Teilnehmende), zu voll ist oder du die Eignungsprüfung für Kunst nicht bestehst.</p>${ib("zweitwunsch","Mehr zum Zweitwunsch")}
   ${opts("lk2alt",lk2opts.map(k=>[k,N[k],k==="KU"&&S.mlk&&S.lk2alt!=="KU"?"nicht mit Musik als 3. LK":"",k===S.lk2||(k==="KU"&&S.mlk&&S.lk2alt!=="KU")]))}
   ${anyRate && rec2.length?`<div class="msg info">Nach deinen Angaben passen die Fächer in dieser Reihenfolge: ${rec2.map(k=>N[k]).join(", ")}.</div>`:""}
   <p class="hint">Keines der Fächer passt zu dir? Die Oberstufe ist freiwillig. Wer nach der Versetzung in Klasse 11 abgeht, hat einen dem Realschulabschluss gleichgestellten mittleren Schulabschluss. Sprich in dem Fall mit deiner Klassenlehrkraft oder mit Herrn Fischer.</p>
@@ -699,7 +699,7 @@ function stepGK(){
   <ul class="tight"><li><b>Variante 1:</b> 3 Naturwissenschaften, 1 Fremdsprache</li>
   <li><b>Variante 2:</b> 2 Naturwissenschaften, 2 Fremdsprachen</li>
   <li><b>Variante 3:</b> 3 Naturwissenschaften, 2 Fremdsprachen</li></ul>
-  ${S.mlk?`<div class="msg info">Mit Musik als 3. LK gilt eine Sonderregel: Du belegst drei der Fächer Kunst, Biologie, Physik und Chemie und eine Fremdsprache mit 3 Stunden.</div>`:""}
+  ${S.mlk?`<div class="msg info">Mit Musik als 3. LK gilt eine Sonderregel: Du belegst drei der Fächer Kunst, Biologie, Physik und Chemie${S.lk2==="E"?". Dein LK Englisch zählt als Fremdsprache.":" und eine Fremdsprache mit 3 Stunden."}</div>`:""}
   <h3>Zweite Fremdsprache</h3>
   ${f2?cb("gk.fs2",`${esc(f2)} weiter belegen`):`<p class="hint">Unter „Über dich“ ist keine zweite Fremdsprache eingetragen.</p>`}
   <h3>Naturwissenschaften</h3>
@@ -795,7 +795,7 @@ function stepExam(){
     <h3>3. Prüfungsfach (schriftlich)</h3>${sel("p3",O.w)}
     <h3>4. Prüfungsfach (mündlich)</h3>${sel("p4",O.m)}
     ${bellBox()}${S.ex.bell?"":`<h3>5. Prüfungsfach (mündlich)</h3>${sel("p5",O.m)}`}
-    <p class="hint">Wer in ${NF(P.other)} unsicher ist, kann es mündlich nehmen und dafür zum Beispiel in Biologie oder Geografie die schriftliche Prüfung schreiben.</p>`;
+    ${(()=>{ const bsp=["BIO","GEO","GE","CH","PH","GRW"].filter(k=>O.w.includes(k)&&k!==P.other&&k!==S.lk1&&k!==S.lk2).slice(0,2).map(k=>NF(k)); return bsp.length?`<p class="hint">Wer in ${NF(P.other)} unsicher ist, kann es mündlich nehmen und dafür zum Beispiel in ${bsp.join(" oder ")} die schriftliche Prüfung schreiben.</p>`:""; })()}`;
   }
   h+=tipsExam(P,O,lab);
   const C=examCheck(P);
@@ -824,23 +824,25 @@ function stepExam(){
 function stepResult(){
   const P=plan();
   const mustDone = P.err.length===0, XC=examCheck(P);
-  let h = mustDone ? `<section class="card hero"><h2>Dein Kursplan steht!</h2><p class="lead" style="margin:0">Alle geprüften Regeln sind erfüllt. Jetzt musst du ihn nur noch auf den Papier-Belegplan übertragen.</p></section>` : `<section class="card"><h2>Fast geschafft</h2><p class="lead" style="margin:0">Ein paar Angaben fehlen noch. Was genau, steht weiter unten.</p></section>`;
+  let h = mustDone ? `<section class="card hero"><h2>Dein Kursplan steht!</h2><p class="lead" style="margin:0">Alle geprüften Regeln sind erfüllt. Jetzt musst du ihn nur noch ausdrucken und unterschreiben oder auf den Papier-Belegplan übertragen.</p></section>` : `<section class="card"><h2>Fast geschafft</h2><p class="lead" style="margin:0">Ein paar Angaben fehlen noch. Was genau, steht weiter unten.</p></section>`;
   h+=`<section class="card"><h2>Ausfüllhilfe für den Belegplan</h2>
-  ${mustDone?`<div class="msg ok">Dein Plan erfüllt alle hier geprüften Regeln. Übertrage ihn so auf den Papier-Belegplan.</div>`:`<div class="msg err">Es fehlen noch Angaben oder es gibt Regelverstöße (${P.err.length}). Siehe unten.</div>`}
+  ${mustDone?`<div class="msg ok">Dein Plan erfüllt alle hier geprüften Regeln.</div>`:`<div class="msg err">Es fehlen noch Angaben oder es gibt Regelverstöße (${P.err.length}). Siehe unten.</div>`}
   ${mustDone && !XC.ok?`<div class="msg warn">${XC.err.length?"Deine Abi-Fächer passen so noch nicht zusammen.":"Deine Abi-Fächer sind noch nicht vollständig gewählt."} Auf dem Belegplan stehen sie nicht, sie hängen aber von deinen Kursen ab. Schau vor der Abgabe noch einmal hinein.</div><div class="opt"><button type="button" class="btn ghost small" data-go="5">Zu den Abi-Fächern</button></div>`:""}
-  <p class="lead">Leg den Papier-Belegplan neben dich und geh diese Liste von oben nach unten durch.</p>
+  ${PRINT_OK?`<h3>Ausdrucken</h3><p>Den Ausdruck dieser Seite nimmt die Oberstufenkoordination statt des Papier-Belegplans an. Gedruckt wird nur das Formular auf einer A4-Seite. Name, Geburtsdatum und Unterschriften trägst du von Hand ein.${mustDone?"":" Dein Plan ist noch nicht vollständig. Gedruckt wird er trotzdem so, wie er gerade ist."}</p><div class="opt"><button type="button" class="btn small" data-print>Belegplan drucken</button></div><p class="hint">Am Handy kannst du im Druckdialog auch als PDF speichern.</p>`:`<p class="hint">Drucken geht auf kursplaner.ilkoeichelmann.de. Hier in claude.ai ist es gesperrt.</p>`}
+  <h3>${PRINT_OK?"Oder von Hand ausfüllen":"Von Hand ausfüllen"}</h3>
+  <p>Leg den Papier-Belegplan neben dich und geh diese Liste von oben nach unten durch.</p>
   ${fillList(P)}
   <details class="paperbox"><summary><span><b>Belegplan als Formular ansehen</b><small>So sieht dein ausgefüllter Papier-Belegplan aus</small></span><i class="chev" aria-hidden="true"></i></summary>
   <p class="hint">Nachbildung des Formulars. Schwarz ist vorgedruckt, <b class="inkblue">blau</b> ist das, was du einträgst. Am Handy kannst du seitlich wischen.</p>
   ${paperSheet(P)}
 </details>
-  ${PRINT_OK?`<div class="opt" style="margin-top:12px"><button type="button" class="btn small" data-print>Belegplan drucken</button></div><p class="hint">${mustDone?"":"Dein Plan ist noch nicht vollständig. Gedruckt wird er trotzdem so, wie er gerade ist. "}Gedruckt wird nur das Formular auf einer A4-Seite. Name, Geburtsdatum und Unterschriften trägst du von Hand ein. Am Handy kannst du im Druckdialog auch als PDF speichern.</p>`:`<p class="hint">Drucken geht auf kursplaner.ilkoeichelmann.de. Hier in claude.ai ist es gesperrt.</p>`}
+
   <p style="margin-top:12px">Wochenstunden ohne Sportfahrten: <b>ca. ${P.hours}</b> · Sportkosten: <b>${costTxt(P)}</b></p>
   </section>`;
 
   h+=`<section class="card"><h2>Checkliste</h2><ul class="tight">
+   <li>Belegplan ausdrucken oder den Papier-Belegplan nach der Liste oben ausfüllen. Von Hand sperrst du dabei auch die LK-Fächer in der Grundkursliste.</li>
    <li>Persönliche Angaben eintragen: Name, Geburtsdatum und -ort, Datum des Eintritts in die Oberstufe</li>
-   <li>LK-Fächer in der Grundkursliste sperren</li>
    <li>Vermerken, falls du ernsthaft überlegst, die 10. Klasse zu wiederholen, nach der 10. Klasse abzugehen oder ins Ausland zu gehen</li>
    <li>Unterschreiben: du und deine Eltern.</li>
    <li><b>Abgabe bis Freitag, ${ABGABE}, bei der Klassenlehrkraft</b></li></ul></section>`;
@@ -937,7 +939,7 @@ function fillList(P){
   items.push(`<b>Ankreuzen:</b> ${kreuz.join(", ")}`);
   if(S.mlk) items.push(`Bei <b>Musik</b> schreibst du <b>LF</b> in die Spalte Belegung (drittes LK-Fach).`);
   const sperr=[S.lk1,S.lk2].filter(Boolean).map(k=>rowName[k]||null).filter(Boolean);
-  if(L("KU")) sperr.push("Musik");
+  if(L("KU")) sperr.push("Musik (wegen LK Kunst)");
   if(sperr.length) items.push(`<b>Sperren</b> (durchstreichen, weil LK): ${sperr.join(", ")}`);
   P.gk.filter(c=>c.repl).forEach(c=>{
     if(c.k==="FS2") items.push(`Unten in der Zeile <b>weitere fortgeführte Fremdsprache</b> schreibst du ${esc(fs2Name())} und kreuzt <b>${replCode(c.repl)}</b> an. In die Zeilen <b>Fremdsprache</b> oben trägst du sie nicht ein.`);
@@ -1127,7 +1129,7 @@ document.addEventListener("click",e=>{
   if(t.dataset.quiz!==undefined){ const i=Number(t.dataset.quiz); S.quiz[i]=Number(t.dataset.val); JUST="quiz|"+i+"|"+t.dataset.val; const ok=quizOk(i); if(!ok) QWRONG=i; else QFRESH=i; sfx(ok?"ok":"no"); save(); render(); return; }
   if(t.dataset.field){ const f=S.p.fields, k=t.dataset.field; const i=f.indexOf(k); if(i>=0) f.splice(i,1); else if(k==="offen") f.splice(0,f.length,k); else { const o=f.indexOf("offen"); if(o>=0) f.splice(o,1); f.push(k); } save(); render(); return; }
   if(t.dataset.fb!==undefined){ FB=t.dataset.fb; sfx("sel"); render(); return; }
-  if(t.dataset.fbsend!==undefined){ if(!FB) return; const m="post"+String.fromCharCode(64)+"ilkoeichelmann.de"; const body=(FBT.trim()?FBT.trim()+"\n\n":"")+"Version 1.0 (Build 82)"; location.href="mai"+"lto:"+m+"?subject="+encodeURIComponent("Kursplaner Rückmeldung: "+FB)+"&body="+encodeURIComponent(body); return; }
+  if(t.dataset.fbsend!==undefined){ if(!FB) return; const m="post"+String.fromCharCode(64)+"ilkoeichelmann.de"; const body=(FBT.trim()?FBT.trim()+"\n\n":"")+"Version 1.0 (Build 83)"; location.href="mai"+"lto:"+m+"?subject="+encodeURIComponent("Kursplaner Rückmeldung: "+FB)+"&body="+encodeURIComponent(body); return; }
   if(t.dataset.print!==undefined){ printPrep(); try{ window.print(); }catch(e){} return; }
   if(t.dataset.copy!==undefined){ const txt=document.getElementById("copytext").value;
     try{ navigator.clipboard.writeText(txt).then(()=>{document.getElementById("copyok").textContent="Kopiert.";},()=>{document.getElementById("copyok").textContent="Kopieren hat nicht geklappt. Markiere den Text bitte und kopiere ihn selbst.";}); }
